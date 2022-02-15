@@ -17,3 +17,4 @@
 <br>
 
 ## **✨ 회의록**
+- [2022년 2월 15일](https://github.com/damilog/board-sample/wiki/2022%EB%85%84-2%EC%9B%94-15%EC%9D%BC)
