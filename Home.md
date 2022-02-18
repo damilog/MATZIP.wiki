@@ -20,3 +20,4 @@
 - [2022년 2월 15일](https://github.com/damilog/board-sample/wiki/2022%EB%85%84-2%EC%9B%94-15%EC%9D%BC)
 - [2022년 2월 16일](https://github.com/damilog/board-sample/wiki/2022%EB%85%84-2%EC%9B%94-16%EC%9D%BC)
 - [2022년 2월 17일](https://github.com/damilog/board-sample/wiki/2022%EB%85%84-2%EC%9B%94-17%EC%9D%BC)
+- [2022년 2월 18일](https://github.com/damilog/board-sample/wiki/2022%EB%85%84-2%EC%9B%94-18%EC%9D%BC)
