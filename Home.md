@@ -9,6 +9,7 @@
 
 ## **✨ Tech**
 - [게시판 기능 구현 목록](https://github.com/damilog/board-sample/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90-%EA%B5%AC%ED%98%84-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
+- [API 문서](https://github.com/damilog/board-sample/wiki/API-%EB%AC%B8%EC%84%9C)
 
 <br>
 
