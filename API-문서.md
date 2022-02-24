@@ -20,8 +20,12 @@
 {
   // request
   title: "루피네 한식당",
-  content: "루피가 요리해줘요",
-  price: 20000,
+  content: "가지덮밥, 멘보샤",
+  thumbnail: "썸네일 이미지 주소",
+  naverUrl: "네이버 지도 주소",
+  naverRating: "네이버 평점",
+  naverComment: "네이버 리뷰 개수",
+  price: "20000",
   category: "한식"
 }
 ```
