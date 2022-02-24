@@ -88,9 +88,8 @@
 - /api/category - GET ✅
 ```json 
 {
-    categories: [ 
-      { 
-        name: "한식"
-      },
+    [ 
+      "한식",
+      "중식",
       ...
 }
