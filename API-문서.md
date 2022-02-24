@@ -21,10 +21,11 @@
   // request
   title: "루피네 한식당",
   content: "가지덮밥, 멘보샤",
-  thumbnail: "썸네일 이미지 주소",
-  naverUrl: "네이버 지도 주소",
-  naverRating: "네이버 평점",
-  naverComment: "네이버 리뷰 개수",
+  thumbnail: "https://dkjfkdls",
+  naverUrl: "https://djdsl",
+  naverRating: "4.39",
+  naverComment: "139",
+  address: "서울시 어쩌구"
   price: "20000",
   category: "한식"
 }
