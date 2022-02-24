@@ -9,7 +9,7 @@
   ]
 }
 ```
-- /api/matzip/category/{categoryId}/{pageNumber} - GET(size=12), 평점순으로 sorting
+- /api/matzip/category/{categoryId}/{pageNumber} - GET(size=12), 평점순으로 sorting  ✅
 ```json
 {
   matzips: [
@@ -38,7 +38,7 @@
 }
 ```
 
-- /api/matzip/{matzipId} - GET
+- /api/matzip/{matzipId} - GET  ✅
 ```json
 {
   id: 1,
@@ -57,7 +57,7 @@
 }
 ```
 
-- /api/matzip/{matzipId} - PUT(PATCH)
+- /api/matzip/{matzipId} - PUT(PATCH) ✅
 ```json
 {
   title: "루피네 외식당",
@@ -65,9 +65,9 @@
 }
 ```
 
-- /api/matzip/{matzipId} - DELETE
+- /api/matzip/{matzipId} - DELETE  ✅
 
-- /api/matzip/{matzipId}/reviews - POST
+- /api/matzip/{matzipId}/reviews - POST  ✅
 ```json
 {
   content: "존맛!!",
@@ -83,7 +83,7 @@
 }
 ```
 
-- /api/matzip/{matzipId}/reviews/{matzipReviewId} - DELETE
+- /api/matzip/{matzipId}/reviews/{matzipReviewId} - DELETE  ✅
 
 - /api/category - GET ✅
 ```json 
