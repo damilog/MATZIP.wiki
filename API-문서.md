@@ -6,7 +6,7 @@
   ]
 }
 ```
-- /api/category/{categoryId}/{pageNumber} - GET(size=12), 평점순으로 sorting
+- /api/matzip/category/{categoryId}/{pageNumber} - GET(size=12), 평점순으로 sorting
 ```json
 {
   matzips: [
@@ -66,7 +66,7 @@
 
 - /api/matzip/{matzipId}/reviews/{matzipReviewId} - DELETE
 
-- /api/matzip/category - GET
+- /api/category - GET
 ```json 
 {
     categories: [ 
