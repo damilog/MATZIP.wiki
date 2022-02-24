@@ -6,7 +6,7 @@
   ]
 }
 ```
-- /api/matzip/category/{categoryId}/{pageNumber} - GET(size=12), 평점순으로 sorting
+- /api/category/{categoryId}/{pageNumber} - GET(size=12), 평점순으로 sorting
 ```json
 {
   matzips: [
