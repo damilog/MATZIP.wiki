@@ -1,8 +1,11 @@
-- /api/matzip/{pageNumber} - GET(size=12), 평점순으로 sorting
+- /api/matzip/{pageNumber} - GET(size=12), 평점순으로 sorting ✅
 ```json
 {
   matzips: [
-     {id: 1, title: "루피네 한식당", content: "루피가 요리해줘요!", thumbnail: "naver/어쩌구저쩌구", rating: 3.5, price: 10000},....
+     {id: 1, title: "루피네 한식당", 
+      content: "루피가 요리해줘요!", 
+      thumbnail: "naver/어쩌구저쩌구", 
+      rating: 3.5, price: 10000},....
   ]
 }
 ```
@@ -10,12 +13,15 @@
 ```json
 {
   matzips: [
-      {id: 1, title: "루피네 한식당", content: "루피가 요리해줘요!", thumbnail: "naver/어쩌구저쩌구", rating: 3.5, price: 10000},....
+      {id: 1, title: "루피네 한식당", 
+       content: "루피가 요리해줘요!", 
+       thumbnail: "naver/어쩌구저쩌구", 
+       rating: 3.5, price: 10000},....
   ]
 }
 ```
 
-- /api/matzip - POST
+- /api/matzip - POST ✅
 ```json
 {
   // request
@@ -79,11 +85,11 @@
 
 - /api/matzip/{matzipId}/reviews/{matzipReviewId} - DELETE
 
-- /api/category - GET
+- /api/category - GET ✅
 ```json 
 {
     categories: [ 
-      { id : 1,
+      { 
         name: "한식"
       },
       ...
