@@ -57,3 +57,5 @@
 ```
 
 - /api/matzip/{matzipId}/reviews/{matzipReviewId} - DELETE
+
+- /api/matzip/category - GET
