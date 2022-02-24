@@ -59,3 +59,12 @@
 - /api/matzip/{matzipId}/reviews/{matzipReviewId} - DELETE
 
 - /api/matzip/category - GET
+```json 
+{
+    categories: [ 
+      { id : 1,
+        name: "한식"
+      },
+      ...
+}
+```
