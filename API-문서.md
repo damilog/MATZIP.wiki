@@ -6,6 +6,14 @@
   ]
 }
 ```
+- /api/matzip/category/{categoryId}/{pageNumber} - GET(size=12), 평점순으로 sorting
+```json
+{
+  matzips: [
+     {id: 1, title: "루피네 한식당", content: "루피가 요리해줘요!", url: "naver/어쩌구저쩌구", rating: 3.5},....
+  ]
+}
+```
 
 - /api/matzip - POST
 ```json
@@ -67,4 +75,3 @@
       },
       ...
 }
-```
