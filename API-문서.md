@@ -2,7 +2,7 @@
 ```json
 {
   matzips: [
-     {id: 1, title: "루피네 한식당", content: "루피가 요리해줘요!", url: "naver/어쩌구저쩌구", rating: 3.5},....
+     {id: 1, title: "루피네 한식당", content: "루피가 요리해줘요!", thumbnail: "naver/어쩌구저쩌구", rating: 3.5, price: 10000},....
   ]
 }
 ```
@@ -10,7 +10,7 @@
 ```json
 {
   matzips: [
-     {id: 1, title: "루피네 한식당", content: "루피가 요리해줘요!", url: "naver/어쩌구저쩌구", rating: 3.5},....
+      {id: 1, title: "루피네 한식당", content: "루피가 요리해줘요!", thumbnail: "naver/어쩌구저쩌구", rating: 3.5, price: 10000},....
   ]
 }
 ```
@@ -21,6 +21,7 @@
   // request
   title: "루피네 한식당",
   content: "가지덮밥, 멘보샤",
+  view: 123,
   thumbnail: "https://dkjfkdls",
   naverUrl: "https://djdsl",
   naverRating: "4.39",
@@ -37,7 +38,14 @@
   id: 1,
   title: "루피네 한식당",
   content: "루피가 요리해줘요!",
-  viewCount: 123,
+  view: 123,
+  thumbnail: "https://dkjfkdls",
+  naverUrl: "https://dkjfkjl",
+  naverRating: "4.39",
+  naverComment: 139,
+  address: "서울시 어쩌구"
+  price: "20000",
+  category: "한식",
   rating: 3.5,
   comments : {id: 1, content: "존맛!!", rating: "3.5"}, ......
 }
